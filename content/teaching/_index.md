@@ -58,7 +58,9 @@ sections:
           · [corrigé](/teaching/formation-ml/tp2_non_supervise_corrige.ipynb)
 
         Environnement : `numpy`, `scikit-learn`, `matplotlib`, `pandas`, et `torch`
-        pour le TP2. Tout tourne hors ligne sur CPU.
+        pour le TP2. Tout tourne sur CPU. Les TP0 et TP1 utilisent un petit fichier de
+        fonctions de tracé, [outils.py](/teaching/formation-ml/outils.py), inclus dans
+        l'archive du TP1 et téléchargé automatiquement au premier lancement s'il manque.
     design:
       columns: '1'
 ---
