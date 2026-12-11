@@ -24,6 +24,17 @@ sections:
   - block: markdown
     content:
       text: |-
+        ## Natural Language Processing and LLM
+
+        ESIEE Paris, 5th year, 2026-2027. From n-grams to aligned language models:
+        slides, tutorial sheets and lab notebooks.
+        [Course page](/teaching/nlp-llm/)
+    design:
+      columns: '1'
+
+  - block: markdown
+    content:
+      text: |-
         ## Formation Machine Learning
 
         **Travaux pratiques (notebooks Jupyter).**
