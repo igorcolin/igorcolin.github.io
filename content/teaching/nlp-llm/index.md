@@ -28,7 +28,7 @@ sections:
           (current `lmlearn`: version 2026.12.11.2), [instructions](#setup).
         - **Assessment:** lab checkpoints (25%), project in pairs (35%), written exam (40%).
         - **Contact:** [igor.colin@esiee.fr](mailto:igor.colin@esiee.fr).
-        - **Latest updates:** 11 Dec, Lab 1 and the setup archive.
+        - **Latest updates:** 11 Dec, slides of session 1, Lab 1 and the setup archive.
 
         </div>
 
@@ -36,7 +36,7 @@ sections:
 
         | Session | Date | Room | Topic | Slides | Handout | Tutorial | Lab |
         |---|---|---|---|---|---|---|---|
-        | 1 | <time datetime="2026-12-11T13:00">Fri 11 Dec, 13:00</time> | Online (Teams) | Language models: probabilities over text, n-grams, perplexity, generation |  |  |  | [ipynb](/teaching/nlp-llm/lab01.ipynb) · [Colab](/teaching/nlp-llm/lab01-colab.ipynb) |
+        | 1 | <time datetime="2026-12-11T13:00">Fri 11 Dec, 13:00</time> | Online (Teams) | Language models: probabilities over text, n-grams, perplexity, generation | [pdf](/teaching/nlp-llm/lecture01.pdf) | [pdf](/teaching/nlp-llm/lecture01-handout.pdf) |  | [ipynb](/teaching/nlp-llm/lab01.ipynb) · [Colab](/teaching/nlp-llm/lab01-colab.ipynb) |
         | 2 | to come |  | Tokenization and word embeddings |  |  |  |  |
         | 3 | to come |  | Neural language models |  |  |  |  |
         | 4 | to come |  | Attention and the transformer |  |  |  |  |
