@@ -38,7 +38,8 @@ sections:
         ## Formation Machine Learning
 
         **Slides.**
-        [Jour 1 : apprentissage supervisé](/teaching/formation-ml/slides_jour1.pdf)
+        [Jour 1 : apprentissage supervisé](/teaching/formation-ml/slides_jour1.pdf) ·
+        [Jour 2 : les principales méthodes supervisées](/teaching/formation-ml/slides_jour2.pdf)
 
         **Travaux pratiques (notebooks Jupyter).**
         Trois TP en Python, à faire dans l'ordre. Chaque notebook est une version
